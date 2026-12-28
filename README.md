@@ -1,5 +1,8 @@
 # GitHub Eğitim - GitHubTest
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 Bu depo, GitHub üzerinde eğitim ve alıştırma (classroom-style) amaçlı kullanılmak üzere hazırlanmıştır.
 
 İçerik
